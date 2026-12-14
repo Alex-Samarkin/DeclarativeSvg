@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "DeclarativeSvg.Viewer (Package)": {
+      "commandName": "MsixPackage"
+    },
+    "DeclarativeSvg.Viewer (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}

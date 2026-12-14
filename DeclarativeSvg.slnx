@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/Элементы решения/">
+    <File Path="AGENTS.md" />
+    <File Path="ARCHITECTURE.md" />
+  </Folder>
+  <Project Path="DeclarativeSvg.Core/DeclarativeSvg.Core.csproj" />
+  <Project Path="DeclarativeSvg.Viewer/DeclarativeSvg.Viewer.csproj">
+    <Platform Project="x64" />
+    <Deploy />
+  </Project>
+</Solution>
